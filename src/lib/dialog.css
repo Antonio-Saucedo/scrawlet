@@ -1,0 +1,41 @@
+#delete-dialog {
+    background-color: var(--surface);
+    border: none;
+    border-radius: 6px;
+    box-shadow: 0 8px 24px rgba(13, 27, 42, 0.25);
+    color: var(--text);
+    margin: auto;
+    padding: 8px;
+}
+
+#delete-dialog::backdrop {
+    background-color: var(--backdrop);
+}
+
+#delete-dialog p {
+    font-size: 12px;
+    margin: 0 0 4px;
+}
+
+#delete-dialog .dialog-detail {
+    color: var(--text-muted);
+    margin-bottom: 16px;
+}
+
+#delete-dialog .dialog-actions {
+    display: flex;
+    gap: 8px;
+    justify-content: flex-end;
+}
+
+#delete-dialog .dialog-actions button {
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    padding: 6px 10px;
+}
+
+#delete-dialog .dialog-actions .danger {
+    background-color: var(--danger);
+    color: var(--danger-text);
+}

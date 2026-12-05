@@ -1,0 +1,38 @@
+name: CI
+
+# Run on every push to main and pull requests.
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check-and-build:
+    runs-on: ubuntu-latest
+
+    steps:
+      # Get a copy of the repo on GitHub's machine.
+      - uses: actions/checkout@v6
+
+      # Install Node 22 (the same major version used for development) and cache npm downloads.
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+          cache: npm
+
+      # Install the exact versions from package-lock.json.
+      - run: npm ci
+
+      - run: npm run lint
+      - run: npm run format:check
+      - run: npm run test:run
+      - run: npm run build
+
+      # Keep the zip so it can be downloaded from the run's page.
+      - uses: actions/upload-artifact@v7
+        with:
+          name: scrawlet-zip
+          path: dist/*.zip

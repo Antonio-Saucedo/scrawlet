@@ -1,0 +1,39 @@
+# --- Dependencies ---
+node_modules/
+.npm
+
+# --- Logs ---
+logs
+*.log
+npm-debug.log*
+
+# --- Test coverage (Vitest / Jest) ---
+coverage/
+*.lcov
+
+# --- Tool caches ---
+.eslintcache
+.vite/
+vite.config.*.timestamp-*
+vitest.config.*.timestamp-*
+
+# --- Extension build output (rebuilt from source for each release) ---
+dist/
+*.zip
+*.crx
+
+# --- Private key created by "Pack extension" in chrome://extensions ---
+*.pem
+
+# --- Secrets ---
+.env
+.env.*
+!.env.example
+
+# --- OS files ---
+.DS_Store
+Thumbs.db
+
+# --- Editor files ---
+.vscode/
+.idea/

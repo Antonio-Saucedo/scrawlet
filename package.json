@@ -1,0 +1,35 @@
+{
+  "name": "scrawlet",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A Google Chrome web extension used to keep website notes",
+  "scripts": {
+    "test": "vitest",
+    "test:run": "vitest run",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "build": "node scripts/build.js",
+    "release": "npm run lint && npm run format:check && npm run test:run && npm run build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Antonio-Saucedo/scrawlet.git"
+  },
+  "keywords": [],
+  "author": "Antonio Saucedo",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/Antonio-Saucedo/scrawlet/issues"
+  },
+  "homepage": "https://github.com/Antonio-Saucedo/scrawlet#readme",
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "archiver": "^8.0.0",
+    "eslint": "^10.16.0",
+    "globals": "^17.15.0",
+    "prettier": "^3.10.2",
+    "vitest": "^5.1.2"
+  }
+}

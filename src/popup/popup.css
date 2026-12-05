@@ -1,0 +1,166 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    color-scheme: light dark;
+
+    --bg: #ffffff;
+    --surface: #ffffff;
+    --border: #d9e6f5;
+    --text: #0d1b2a;
+    --text-muted: #4a5566;
+    --link: #0038a8;
+    --danger: #d53f44;
+    --danger-text: #ffffff;
+    --disabled-bg: #efc7bd;
+    --disabled-text: #7a2e2a;
+    --success-bg: #d2f4d9;
+    --success-text: #0d1b2a;
+    --backdrop: rgba(13, 27, 42, 0.4);
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg: #0d1b2a;
+        --surface: #16263a;
+        --border: #2e4560;
+        --text: #e8e4dc;
+        --text-muted: #9fb0c6;
+        --link: #6b8cc9;
+        --disabled-bg: #4a2a2e;
+        --disabled-text: #c99a9d;
+        --success-bg: #1f4d35;
+        --success-text: #d2f4d9;
+        --backdrop: rgba(0, 0, 0, 0.6);
+    }
+}
+
+body {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: system-ui, sans-serif;
+    padding: 6px;
+    width: 250px;
+}
+
+h1 {
+    font-size: 24px;
+}
+
+h1,
+h2,
+p,
+#counter {
+    cursor: default;
+}
+
+h2 {
+    font-size: 18px;
+    margin: 5px 0;
+    overflow-wrap: anywhere;
+}
+
+textarea {
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    color: var(--text);
+    height: 100px;
+    max-height: 250px;
+    min-height: 100px;
+    padding: 5px;
+    resize: vertical;
+    width: 100%;
+}
+
+textarea,
+#counter,
+#status {
+    font-size: 12px;
+}
+
+textarea:focus-visible,
+button:focus-visible {
+    outline: 2px solid var(--link);
+    outline-offset: 2px;
+}
+
+textarea,
+button {
+    font-family: inherit;
+}
+
+button {
+    font-size: 13px;
+}
+
+#delete-button {
+    border: none;
+    border-radius: 6px;
+    display: block;
+    margin-left: auto;
+    padding: 5px;
+}
+
+#delete-button:not(:disabled) {
+    cursor: pointer;
+}
+
+#delete-button:disabled {
+    background-color: var(--disabled-bg);
+    color: var(--disabled-text);
+}
+
+#delete-button,
+#status.error {
+    background-color: var(--danger);
+    color: var(--danger-text);
+}
+
+#status {
+    background-color: var(--success-bg);
+    color: var(--success-text);
+    max-width: 234px;
+    opacity: 0;
+    padding: 6px;
+    position: absolute;
+    right: 8px;
+    top: 8px;
+    transform: translateY(-4px);
+    transition:
+        opacity 200ms ease,
+        transform 200ms ease,
+        visibility 0s linear 200ms;
+    visibility: hidden;
+}
+
+#status.visible {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+    transition:
+        opacity 200ms ease,
+        transform 200ms ease,
+        visibility 0s;
+}
+
+.link-button {
+    background: none;
+    border: none;
+    color: var(--link);
+    cursor: pointer;
+    display: block;
+    margin-top: 8px;
+    padding: 0;
+    text-decoration: underline;
+}
+
+/* Respect users who turn off animations in their OS settings */
+@media (prefers-reduced-motion: reduce) {
+    #status,
+    #status.visible {
+        transition: none;
+    }
+}

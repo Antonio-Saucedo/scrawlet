@@ -1,0 +1,169 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    color-scheme: light dark;
+
+    --bg: #f7f5f0;
+    --surface: #ffffff;
+    --border: #d9e6f5;
+    --text: #0d1b2a;
+    --text-muted: #4a5566;
+    --link: #0038a8;
+    --danger: #d53f44;
+    --danger-text: #ffffff;
+    --error-text: #a12a2e;
+    --backdrop: rgba(13, 27, 42, 0.4);
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg: #0d1b2a;
+        --surface: #16263a;
+        --border: #2e4560;
+        --text: #e8e4dc;
+        --text-muted: #9fb0c6;
+        --link: #6b8cc9;
+        --error-text: #f08a8d;
+        --backdrop: rgba(0, 0, 0, 0.6);
+    }
+}
+
+body {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: system-ui, sans-serif;
+}
+
+:focus-visible {
+    outline: 2px solid var(--link);
+    outline-offset: 2px;
+}
+
+header,
+main {
+    margin: 0 auto;
+    max-width: 720px;
+    padding: 0 24px;
+}
+
+header {
+    align-items: center;
+    display: flex;
+    gap: 12px;
+    padding-top: 32px;
+}
+
+header h1 {
+    font-size: 28px;
+    margin: 0;
+}
+
+main {
+    padding-bottom: 48px;
+}
+
+section {
+    background-color: var(--surface);
+    border-radius: 10px;
+    margin-top: 20px;
+    padding: 20px;
+}
+
+section p {
+    margin: 0 0 8px;
+}
+
+h2 {
+    font-size: 18px;
+    margin: 0 0 12px;
+}
+
+.error {
+    color: var(--error-text);
+}
+
+#notes-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.setting {
+    align-items: center;
+    cursor: pointer;
+    display: flex;
+    gap: 8px;
+}
+
+meter {
+    height: 12px;
+    width: 100%;
+}
+
+button {
+    font-family: inherit;
+}
+
+.link-button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    text-decoration: underline;
+}
+
+.link-button,
+a {
+    color: var(--link);
+}
+
+.note {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 12px;
+}
+
+.note-header {
+    align-items: center;
+    display: flex;
+    gap: 12px;
+    justify-content: space-between;
+}
+
+.note-site {
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+/* Long notes show their first 4 lines; the full text is in the popup. */
+.note .note-text {
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 4;
+    display: -webkit-box;
+    margin: 8px 0 4px;
+    overflow: hidden;
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
+}
+
+.note-delete {
+    background-color: var(--danger);
+    border: none;
+    border-radius: 6px;
+    color: var(--danger-text);
+    cursor: pointer;
+    padding: 6px 10px;
+}
+
+.note .note-updated,
+.hint {
+    color: var(--text-muted);
+    font-size: 13px;
+}

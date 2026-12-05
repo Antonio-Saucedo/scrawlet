@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <title>Scrawlet</title>
+        <link rel="stylesheet" href="../lib/dialog.css" />
+        <link rel="stylesheet" href="popup.css" />
+        <script type="module" src="popup.js"></script>
+    </head>
+    <body>
+        <h1>Scrawlet</h1>
+        <h2 id="current-domain"></h2>
+        <div id="editor">
+            <textarea id="note" placeholder="Add your note here." aria-label="Note for this site"></textarea>
+            <div id="counter"></div>
+            <button id="delete-button" type="button">Delete note</button>
+            <p id="status" aria-live="polite"></p>
+            <dialog id="delete-dialog" aria-labelledby="delete-dialog-title">
+                <form method="dialog">
+                    <p id="delete-dialog-title">Delete this note?</p>
+                    <p class="dialog-detail">This can't be undone.</p>
+                    <div class="dialog-actions">
+                        <button value="cancel" autofocus>Cancel</button>
+                        <button class="danger" value="confirm">Delete</button>
+                    </div>
+                </form>
+            </dialog>
+        </div>
+        <button id="open-options" class="link-button" type="button">All notes &amp; settings</button>
+    </body>
+</html>

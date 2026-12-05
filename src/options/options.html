@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <title>Scrawlet Options</title>
+        <link rel="icon" href="../icons/32.png" />
+        <link rel="stylesheet" href="../lib/dialog.css" />
+        <link rel="stylesheet" href="options.css" />
+        <script type="module" src="options.js"></script>
+    </head>
+    <body>
+        <header>
+            <img src="../icons/48.png" alt="" width="48" height="48" />
+            <h1>Scrawlet</h1>
+        </header>
+
+        <main>
+            <section aria-labelledby="notes-heading">
+                <h2 id="notes-heading">Your notes</h2>
+                <p id="notes-error" class="error" role="alert" hidden></p>
+                <p id="notes-empty" class="hint" hidden>
+                    You don't have any notes yet. Open Scrawlet on a website to add one.
+                </p>
+                <ul id="notes-list"></ul>
+            </section>
+
+            <section aria-labelledby="settings-heading">
+                <h2 id="settings-heading">Settings</h2>
+                <label class="setting">
+                    <input id="show-badge" type="checkbox" />Show a note count on the toolbar icon
+                </label>
+            </section>
+
+            <section aria-labelledby="storage-heading">
+                <h2 id="storage-heading">Storage</h2>
+                <meter id="storage-meter" min="0" max="1" low="0.75" high="0.9" optimum="0"></meter>
+                <p id="storage-text"></p>
+                <p class="hint">Notes sync to every Chrome browser signed in to your account.</p>
+            </section>
+
+            <section aria-labelledby="about-heading">
+                <h2 id="about-heading">About</h2>
+                <p>Version <span id="version"></span></p>
+                <p>
+                    Keyboard shortcut: <span id="shortcut"></span>
+                    <button id="change-shortcut" class="link-button" type="button">Change</button>
+                </p>
+                <p>
+                    <a href="https://Antonio-Saucedo.github.io/scrawlet/privacy" target="_blank" rel="noopener"
+                        >Privacy policy</a
+                    >
+                    |
+                    <a href="https://github.com/Antonio-Saucedo/scrawlet" target="_blank" rel="noopener"
+                        >Source code on GitHub</a
+                    >
+                </p>
+            </section>
+        </main>
+
+        <template id="note-template">
+            <li class="note">
+                <div class="note-header">
+                    <span class="note-site"></span>
+                    <button class="note-delete" type="button">Delete</button>
+                </div>
+                <p class="note-text"></p>
+                <p class="note-updated"></p>
+            </li>
+        </template>
+
+        <dialog id="delete-dialog" aria-labelledby="delete-dialog-title">
+            <form method="dialog">
+                <p id="delete-dialog-title">Delete this note?</p>
+                <p class="dialog-detail">This can't be undone.</p>
+                <div class="dialog-actions">
+                    <button value="cancel" autofocus>Cancel</button>
+                    <button class="danger" value="confirm">Delete</button>
+                </div>
+            </form>
+        </dialog>
+    </body>
+</html>
