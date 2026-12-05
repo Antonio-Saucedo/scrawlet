@@ -1,0 +1,20 @@
+version: 2
+updates:
+  # Dev tools in package.json (ESLint, Prettier, Vitest, archiver).
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      # One pull request for all dev tool updates, instead of one per package.
+      dev-dependencies:
+        dependency-type: development
+
+  # The actions used in .github/workflows (checkout, setup-node, upload-artifact).
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      github-actions:
+        patterns: ["*"]
