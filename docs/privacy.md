@@ -4,13 +4,13 @@ title: Scrawlet Privacy Policy
 
 # Scrawlet Privacy Policy
 
-**Last updated:** December 4, 2026
+**Last updated:** December 5, 2026
 
 Scrawlet is a Chrome extension that lets you save a private note for each website you visit. This policy explains what
 Scrawlet stores, where it is kept, and who can see it.
 
-**In short:** your notes stay in your own Chrome browser. The developer never receives, sees or stores them, and
-Scrawlet sends nothing to any server.
+**In short:** your notes are kept by Chrome, not by Scrawlet. The developer never receives, sees or stores them, and
+Scrawlet itself sends nothing to any server.
 
 ## What Scrawlet stores
 
@@ -49,7 +49,7 @@ note.
 
 ## What Scrawlet does not do
 
-- It does not send your notes or any other data to the developer or to any server.
+- It does not send your notes or any other data to the developer or to any server of its own.
 - It does not use analytics, tracking, cookies or advertising.
 - It does not sell or share your data with anyone.
 - It does not read the content of the web pages you visit.

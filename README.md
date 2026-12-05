@@ -4,8 +4,7 @@
 
 Private sticky notes for any website. Write a note once and see it every time you come back.
 
-<!-- Add a screenshot once the store images are ready, for example:
-![Scrawlet popup showing a note for github.com](store-assets/screenshot-popup.png) -->
+![Scrawlet popup showing a note on netflix.com](store-assets/scrawlet-screenshot-1.png)
 
 ## Features
 
@@ -31,8 +30,8 @@ Scrawlet requires Chrome 130 or later.
 
 ## Privacy
 
-Your notes stay in your own Chrome browser. Scrawlet sends nothing to the developer or to any server, and has no
-analytics, tracking or ads.
+Your notes are stored by Chrome, and sync to your other Chrome browsers if you use Chrome sync. Scrawlet itself sends
+nothing to the developer or to any server, and has no analytics, tracking or ads.
 
 | Permission | Why Scrawlet needs it                                                                                                                                                               |
 | ---------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
