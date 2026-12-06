@@ -3,7 +3,7 @@
   "name": "Scrawlet",
   "version": "1.0.0",
   "minimum_chrome_version": "130",
-  "description": "Private sticky notes for any website.",
+  "description": "Private sticky notes for any website. Write a note once and see it every time you come back.",
   "permissions": ["storage", "tabs"],
   "action": {
     "default_popup": "popup/popup.html",
