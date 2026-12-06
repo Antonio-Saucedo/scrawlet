@@ -81,6 +81,10 @@ if (domain) {
     textarea.value = note.text;
     updateControls();
 
+    // Ready to type as soon as the popup opens, with the cursor after any existing text.
+    textarea.focus();
+    textarea.setSelectionRange(textarea.value.length, textarea.value.length);
+
     // Kept outside the event listener so each keystroke can cancel the previous pending save.
     let saveTimer;
 
