@@ -53,6 +53,10 @@
                     <a href="https://github.com/Antonio-Saucedo/scrawlet" target="_blank" rel="noopener"
                         >Source code on GitHub</a
                     >
+                    |
+                    <a href="https://github.com/Antonio-Saucedo/scrawlet/issues" target="_blank" rel="noopener"
+                        >Report a problem</a
+                    >
                 </p>
             </section>
         </main>
@@ -60,10 +64,23 @@
         <template id="note-template">
             <li class="note">
                 <div class="note-header">
-                    <span class="note-site"></span>
-                    <button class="note-delete" type="button">Delete</button>
+                    <a class="note-site" target="_blank" rel="noopener"></a>
+                    <div class="note-actions">
+                        <button class="note-edit" type="button">Edit</button>
+                        <button class="note-delete" type="button">Delete</button>
+                    </div>
                 </div>
                 <p class="note-text"></p>
+                <div class="note-editor" hidden>
+                    <textarea class="note-input" name="note-text" rows="5" autocomplete="off"></textarea>
+                    <div class="note-editor-footer">
+                        <span class="note-counter"></span>
+                        <div class="note-actions">
+                            <button class="note-cancel" type="button">Cancel</button>
+                            <button class="note-save" type="button">Save</button>
+                        </div>
+                    </div>
+                </div>
                 <p class="note-updated"></p>
             </li>
         </template>

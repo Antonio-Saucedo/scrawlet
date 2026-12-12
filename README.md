@@ -11,18 +11,18 @@ Private sticky notes for any website. Write a note once and see it every time yo
 - **One note per website.** Open Scrawlet on any site and type. Notes save automatically as you write.
 - **See where you have notes.** A small count on the toolbar icon shows when the site you're on has a note. You can turn
   this off.
-- **All your notes in one place.** The options page lists every note, with storage usage and settings.
+- **All your notes in one place.** The options page lists every note. Edit or delete any of them, or click a site to open it.
 - **Syncs with Chrome.** If you use Chrome sync, your notes follow you to your other Chrome browsers.
 - **Keyboard friendly.** Press <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>S</kbd> to open Scrawlet, and use it fully without a
   mouse.
 - **Light and dark mode.** Follows your system setting.
 
-Notes belong to a site (for example, `github.com`), so the same note appears on every page of that site. `www.` and non-
-`www.` versions of a site share one note. Each note can be up to 1,000 characters.
+Notes belong to a site (for example, `github.com`), so the same note appears on every page of that site. `www.` and
+non-`www.` versions of a site share one note. Each note can be up to 1,000 characters.
 
 ## Install
 
-**Chrome Web Store:** coming soon.
+**Chrome Web Store:** [Install Scrawlet](https://chromewebstore.google.com/detail/scrawlet/epdobeaojgbkjmcmkhhljicdepadgfgj)
 
 **From source:** see [Development](#development), then load the built extension with **Load unpacked**.
 
@@ -84,7 +84,7 @@ scrawlet/
 │   ├── manifest.json
 │   ├── service_worker.js       # toolbar badge and saving the popup's last edit
 │   ├── popup/                  # the note editor that opens from the toolbar
-│   ├── options/                # all notes, settings, storage usage
+│   ├── options/                # all notes (edit, delete), settings, storage usage
 │   ├── lib/                    # shared code, covered by unit tests
 │   │   ├── config.js           # limits, key prefix, timings
 │   │   ├── notes.js            # reading, saving and deleting notes

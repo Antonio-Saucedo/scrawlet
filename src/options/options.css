@@ -4,6 +4,10 @@
     padding: 0;
 }
 
+[hidden] {
+    display: none !important;
+}
+
 :root {
     color-scheme: light dark;
 
@@ -16,6 +20,8 @@
     --danger: #d53f44;
     --danger-text: #ffffff;
     --error-text: #a12a2e;
+    --primary: #0038a8;
+    --primary-text: #ffffff;
     --backdrop: rgba(13, 27, 42, 0.4);
 }
 
@@ -142,7 +148,7 @@ a {
     overflow-wrap: anywhere;
 }
 
-/* Long notes show their first 4 lines; the full text is in the popup. */
+/* Long notes show their first 4 lines; Edit shows the full text. */
 .note .note-text {
     -webkit-box-orient: vertical;
     -webkit-line-clamp: 4;
@@ -164,6 +170,68 @@ a {
 
 .note .note-updated,
 .hint {
+    color: var(--text-muted);
+    font-size: 13px;
+}
+
+/*new*/
+/*new*/
+/*new*/
+/*new*/
+.note-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.note-edit,
+.note-cancel {
+    background-color: transparent;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    color: var(--text);
+    cursor: pointer;
+    padding: 6px 10px;
+}
+
+.note-save {
+    background-color: var(--primary);
+    border: none;
+    border-radius: 6px;
+    color: var(--primary-text);
+    cursor: pointer;
+    padding: 6px 10px;
+}
+
+.note-actions button:disabled {
+    cursor: not-allowed;
+    opacity: 0.5;
+}
+
+.note-editor {
+    margin: 8px 0 4px;
+}
+
+.note-input {
+    background-color: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    color: var(--text);
+    font: inherit;
+    min-height: 120px;
+    padding: 8px;
+    resize: vertical;
+    width: 100%;
+}
+
+.note-editor-footer {
+    align-items: center;
+    display: flex;
+    gap: 12px;
+    justify-content: space-between;
+    margin-top: 8px;
+}
+
+.note-counter {
     color: var(--text-muted);
     font-size: 13px;
 }

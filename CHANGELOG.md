@@ -7,7 +7,17 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ## [Unreleased]
 
-## [1.0.0] - Unreleased
+## [1.1.0] - 2026-12-12
+
+### Added
+
+- Edit notes from **All notes & settings**: click **Edit**, change the text, then **Save** (or press
+  <kbd>Ctrl</kbd>+<kbd>Enter</kbd>). <kbd>Esc</kbd> or **Cancel** leaves the note unchanged, and saving an empty note
+  deletes it after a confirmation.
+- Site names in **All notes & settings** are links that open the site in a new tab.
+- **Report a problem** link in **All notes & settings**, leading to the project's GitHub Issues page.
+
+## [1.0.0] - 2026-12-06
 
 First release.
 
@@ -27,4 +37,5 @@ First release.
 - Clear messages when a note can't be saved, such as when storage is full.
 
 [Unreleased]: https://github.com/Antonio-Saucedo/scrawlet/compare/v1.0.0...HEAD
+[1.1.0]: https://github.com/Antonio-Saucedo/scrawlet/compare/v1.0.0...v1.1.0
 [1.0.0]: https://github.com/Antonio-Saucedo/scrawlet/releases/tag/v1.0.0
