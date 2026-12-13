@@ -24,6 +24,9 @@ non-`www.` versions of a site share one note. Each note can be up to 1,000 chara
 
 **Chrome Web Store:** [Install Scrawlet](https://chromewebstore.google.com/detail/scrawlet/epdobeaojgbkjmcmkhhljicdepadgfgj)
 
+**Manual install:** download the zip from the [latest release](https://github.com/Antonio-Saucedo/scrawlet/releases/latest). Manual
+installations don't update automatically; see the release notes for steps.
+
 **From source:** see [Development](#development), then load the built extension with **Load unpacked**.
 
 Scrawlet requires Chrome 130 or later.
