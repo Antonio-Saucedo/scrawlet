@@ -4,7 +4,7 @@ title: Scrawlet Privacy Policy
 
 # Scrawlet Privacy Policy
 
-**Last updated:** December 5, 2026
+**Last updated:** December 13, 2026
 
 Scrawlet is a Chrome extension that lets you save a private note for each website you visit. This policy explains what
 Scrawlet stores, where it is kept, and who can see it.
@@ -68,4 +68,8 @@ updated" date above will change.
 ## Contact
 
 Questions about this policy or about Scrawlet: email Antonio Saucedo
-at [antonios.softwareengineer@gmail.com](mailto:antonios.softwareengineer@gmail.com)
+at [antonios.softwareengineer@gmail.com](mailto:antonios.softwareengineer@gmail.com).
+
+You can also report problems on [GitHub Issues](https://github.com/Antonio-Saucedo/scrawlet/issues). Issues are public
+and covered by [GitHub's Privacy Statement](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement),
+so please don't include personal information or the text of your notes.
