@@ -1,0 +1,28 @@
+name: Feature idea
+description: Suggest something that would make Scrawlet better.
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the idea!
+
+        **Issues are public.** Please don't include personal information or the text of your notes.
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like Scrawlet to do?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why would it help?
+      description: The problem it solves, or how you'd use it.
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy
+      options:
+        - label: I haven't included personal information or the text of my notes.
+          required: true

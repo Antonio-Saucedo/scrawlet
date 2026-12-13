@@ -1,0 +1,9 @@
+# Every issue starts from a form, so everyone sees the privacy notice.
+blank_issues_enabled: false
+contact_links:
+  - name: Contact privately
+    url: mailto:antonios.softwareengineer@gmail.com
+    about: For anything that includes personal information, or that you'd rather not post publicly.
+  - name: Privacy policy
+    url: https://antonio-saucedo.github.io/scrawlet/privacy
+    about: What Scrawlet stores and how it's handled.
